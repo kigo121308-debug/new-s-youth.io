@@ -237,48 +237,50 @@ body img {
   margin-top: 30px;
   padding: 1.5vw 0;
   background: #fff;
-  border-radius: 50px;
+  border-radius: 3.125rem;
   color: #00357a;
   font-size: 6.25vw;
   font-weight: 800;
   text-align: center;
   text-decoration: none;
+  box-shadow: 0 0.3125rem 0.625rem rgba(0, 0, 0, 0.18),
+              0 0.5rem 1.5rem rgba(0, 0, 0, 0.12);
 }
 
 .l-header__menu-sp_only {
   position: absolute;
-  bottom: 15.625vw;
-  transform: translate(0, -12.5vw);
+  bottom: 0;
+  transform: translateY(-21.875vw);
   display: flex;
   align-items: center;
-  justify-content: stretch;
+  justify-content: center;
+  gap: 11.875vw;
 }
 
 .l-header__menu-social {
   display: flex;
   align-items: center;
   list-style: none;
-  justify-content: left;
-  gap: 10px;
+  justify-content: center;
+  gap: 3.125vw;
 }
 
 .l-header__menu-social-item {
-  width: 35px;
+  width: 9.375vw;
 }
 
-.l-header__menu-legal {
-  box-sizing: border-box;
+.l-header__menu-social-item a {
+  display: block;
 }
 
 .l-header__menu-legal-item {
-  padding: 1.5625vw 0 0;
-  list-style: none;
+  display: block;
+  padding: 0.9375vw 0;
 }
 
 .l-header__menu-legal-item a {
   display: block;
   color: #fff;
   font-size: 3.2vw;
-  text-align: right;
   text-decoration: none;
 }
