@@ -10,6 +10,12 @@ body {
   letter-spacing: 0.0625rem;
 }
 
+body.is-open {
+  position: fixed;
+  width: 100%;
+  overflow: hidden;
+}
+
 img {
   width: 100%;
   height: auto;

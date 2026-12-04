@@ -24,6 +24,7 @@ const nav = document.querySelector(".l-header__menu");
 ham.addEventListener('click', () => {
   ham.classList.toggle('is-open');
   nav.classList.toggle('is-open');
+  document.body.classList.toggle('is-open');
 });
 
 hamLabelText.forEach((label) => {
