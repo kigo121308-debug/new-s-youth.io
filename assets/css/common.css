@@ -189,6 +189,7 @@ body img {
 }
 
 .l-header__menu-main {
+  padding-top: 3.125vw;
   list-style: none;
 }
 
