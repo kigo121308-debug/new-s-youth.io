@@ -176,6 +176,8 @@ body img {
   background: #00357a;
   z-index: 1;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
   overflow-y: auto;
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
@@ -205,56 +207,6 @@ body.is-menu-open {
 .l-header__menu-main-item {
   position: relative;
   padding: 1.5625vw 0;
-}
-
-.l-header__menu-main-item,
-.c-join-SYIO__button,
-.l-header__menu-sp_only {
-  opacity: 0;
-  transform: translateY(1.25rem);
-  transition: opacity 0.45s ease,
-              transform 0.45s cubic-bezier(0.19, 1, 0.22, 1);
-}
-
-.l-header__menu.is-open .l-header__menu-main-item {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.l-header__menu.is-open .l-header__menu-main-item:nth-child(1) {
-  transition-delay: 0.08s;
-}
-
-.l-header__menu.is-open .l-header__menu-main-item:nth-child(2) {
-  transition-delay: 0.14s;
-}
-
-.l-header__menu.is-open .l-header__menu-main-item:nth-child(3) {
-  transition-delay: 0.20s;
-}
-
-.l-header__menu.is-open .l-header__menu-main-item:nth-child(4) {
-  transition-delay: 0.26s;
-}
-
-.l-header__menu.is-open .l-header__menu-main-item:nth-child(5) {
-  transition-delay: 0.32s;
-}
-
-.l-header__menu.is-open .l-header__menu-main-item:nth-child(6) {
-  transition-delay: 0.38s;
-}
-
-.l-header__menu.is-open .c-join-SYIO__button {
-  opacity: 1;
-  transform: translateY(0);
-  transition-delay: 0.44s;
-}
-
-.l-header__menu.is-open .l-header__menu-sp_only {
-  opacity: 1;
-  transform: translateY(0);
-  transition-delay: 0.5s;
 }
 
 .l-header__menu-main a {
@@ -318,46 +270,51 @@ body.is-menu-open {
               0 0.5rem 1.5rem rgba(0, 0, 0, 0.12);
 }
 
-.c-join-SYIO__button::after {
+.c-join-SYIO__button-link::before{
   content: '';
   position: absolute;
-  top: 1vw;
+  top: 50%;
   right: 0.25rem;
+  transform: translateY(-50%);
   width: 10vw;
   height: 10vw;
   background: #00357a;
   border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .c-join-SYIO__button-link::after {
   content: '';
   position: absolute;
-  top: 1vw;
+  top: 50%;
   right: 0.25rem;
+  transform: translateY(-50%);
   width: 10vw;
   height: 10vw;
-  align-items: center;
-  justify-content: center;
   background: url(../img/common/header_join-arrow.svg) center / 6.25vw no-repeat;
   z-index: 2;
+  pointer-events: none;
 }
 
 .l-header__menu-sp_only {
-  position: absolute;
-  bottom: 0;
-  transform: translateY(-21.875vw);
+  position: relative;
+  margin-top: auto;
+  padding: 9.375vw 0 6.25vw;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 11.875vw;
+  justify-content: space-between;
+  gap: 5vw;
+  flex-shrink: 0;
 }
 
 .l-header__menu-social {
   display: flex;
   align-items: center;
-  list-style: none;
   justify-content: center;
   gap: 3.125vw;
+  list-style: none;
+  flex-shrink: 0;
 }
 
 .l-header__menu-social-item {
@@ -366,6 +323,12 @@ body.is-menu-open {
 
 .l-header__menu-social-item a {
   display: block;
+}
+
+.l-header__menu-legal {
+  margin-left: auto;
+  width: max-content;
+  flex-shrink: 0;
 }
 
 .l-header__menu-legal-item {
@@ -378,4 +341,55 @@ body.is-menu-open {
   color: #fff;
   font-size: 3.2vw;
   text-decoration: none;
+  white-space: nowrap;
+}
+
+.l-header__menu-main-item,
+.c-join-SYIO__button,
+.l-header__menu-sp_only {
+  opacity: 0;
+  transform: translateY(1.25rem);
+  transition: opacity 0.45s ease,
+              transform 0.45s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.l-header__menu.is-open .l-header__menu-main-item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.l-header__menu.is-open .l-header__menu-main-item:nth-child(1) {
+  transition-delay: 0.08s;
+}
+
+.l-header__menu.is-open .l-header__menu-main-item:nth-child(2) {
+  transition-delay: 0.14s;
+}
+
+.l-header__menu.is-open .l-header__menu-main-item:nth-child(3) {
+  transition-delay: 0.20s;
+}
+
+.l-header__menu.is-open .l-header__menu-main-item:nth-child(4) {
+  transition-delay: 0.26s;
+}
+
+.l-header__menu.is-open .l-header__menu-main-item:nth-child(5) {
+  transition-delay: 0.32s;
+}
+
+.l-header__menu.is-open .l-header__menu-main-item:nth-child(6) {
+  transition-delay: 0.38s;
+}
+
+.l-header__menu.is-open .c-join-SYIO__button {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.44s;
+}
+
+.l-header__menu.is-open .l-header__menu-sp_only {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.5s;
 }
