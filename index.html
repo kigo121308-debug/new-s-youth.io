@@ -42,7 +42,7 @@
             <img src="assets/img/common/Logo.webp" alt="SYIO">
           </a>
         </h1>
-        <button class="l-header__toggle" type="button" aria-label="メニュー" aria-expanded="false">
+        <button class="l-header__toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
           <span class="l-header__toggle-label">Menu</span>
           <span class="c-icon-hamburger" aria-hidden="true">
             <span></span>
@@ -52,7 +52,7 @@
             <span></span>
           </span>
         </button>
-        <nav class="l-header__menu">
+        <nav class="l-header__menu" id="global-nav">
           <ul class="l-header__menu-main">
             <li class="l-header__menu-main-item is-current"><a href="/">TOP<span>トップ</span></a></li>
             <li class="l-header__menu-main-item"><a href="about/">ABOUT<span>SYIOについて</span></a></li>
@@ -88,6 +88,7 @@
 
     <footer class="footer">
     </footer> <!-- /footer -->
+    <script src="assets/js/jquery/jquery-4.0.0.min.js"></script>
     <script src="assets/js/common.js"></script>
   </body>
 </html>
