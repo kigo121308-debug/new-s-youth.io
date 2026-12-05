@@ -300,7 +300,7 @@ body.is-menu-open {
 .l-header__menu-sp_only {
   position: relative;
   margin-top: auto;
-  padding: 9.375vw 0 6.25vw;
+  padding: 5vw 0 6.25vw;
   display: flex;
   align-items: center;
   justify-content: space-between;
