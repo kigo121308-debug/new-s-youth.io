@@ -481,7 +481,7 @@ body.is-menu-open {
   font-family: Inter, sans-serif;
   font-style: normal;
   font-size: 5vw;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .l-footer__menu-main-item-link-arrow {
@@ -572,6 +572,7 @@ body.is-menu-open {
 .l-footer__socialaccount-title {
   padding: 5vw 0;
   font-size: 5vw;
+  font-weight: 700;
 }
 
 .l-footer__socialaccount-list {
