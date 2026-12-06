@@ -32,14 +32,14 @@
     <link rel="apple-touch-icon" href="assets/img/pageicon/apple-touch-icon-180x180.png" sizes="180x180">
     <link rel="icon" type="image/png" href="assets/img/pageicon/android-chrome-192x192.png" sizes="192x192">
     <link rel="stylesheet" href="assets/css/reset.css">
-    <link rel="stylesheet" href="assets/css/common.css?202612052">
+    <link rel="stylesheet" href="assets/css/common.css?202612051">
   </head>
   <body>
     <header class="l-header">
       <div class="l-header__inner">
         <h1>
-          <a class="l-header__logo" href="/" aria-label="SYIO">
-            <img src="assets/img/common/Logo.webp" alt="SYIO">
+          <a class="l-header__logo" href="/" aria-label="SYIOトップページ">
+            <img src="assets/img/common/Logo.webp" alt="">
           </a>
         </h1>
         <button class="l-header__toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
@@ -52,9 +52,9 @@
             <span></span>
           </span>
         </button>
-        <nav class="l-header__menu" id="global-nav">
+        <nav class="l-header__menu" id="global-nav" aria-label="メインメニュー">
           <ul class="l-header__menu-main">
-            <li class="l-header__menu-main-item is-current"><a href="/">TOP<span>トップ</span></a></li>
+            <li class="l-header__menu-main-item is-current"><a href="/" aria-current="page">TOP<span>トップ</span></a></li>
             <li class="l-header__menu-main-item"><a href="about/">ABOUT<span>SYIOについて</span></a></li>
             <li class="l-header__menu-main-item"><a href="projects/">PROJECTS<span>プロジェクト</span></a></li>
             <li class="l-header__menu-main-item"><a href="news/">NEWS<span>ニュース</span></a></li>
@@ -65,28 +65,118 @@
             <a href="join-SYIO/" class="c-join-SYIO__button-link">Join SYIO</a>
           </div>
           <div class="l-header__menu-sp_only">
-            <ul class="l-header__menu-social">
-              <li class="l-header__menu-social-item" aria-label="Official Instagram"><a href="https://www.instagram.com/syio.official" target="_blank" rel="noopener"><img src="assets/img/common/header_instagram.svg" alt="Instagram"></a></li>
-              <li class="l-header__menu-social-item" aria-label="Official X"><a href="" target="_blank" rel="noopener"><img src="assets/img/common/header_X.svg" alt="X"></a></li>
-              <li class="l-header__menu-social-item" aria-label="Official YouTube"><a href="" target="_blank" rel="noopener"><img src="assets/img/common/header_youtube.svg" alt="Youtube"></a></li>
-            </ul>
-            <ul class="l-header__menu-legal">
-              <li class="l-header__menu-legal-item"><a href="privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a></li>
-              <li class="l-header__menu-legal-item"><a href="terms-of-use/" target="_blank" rel="noopener">サイト利用規約</a></li>
-              <li class="l-header__menu-legal-item"><a href="disclaimer/" target="_blank" rel="noopener">免責事項</a></li>
-              <li class="l-header__menu-legal-item"><a href="event-guidelines/" target="_blank" rel="noopener">イベント参加ガイドライン</a></li>       
-            </ul>
+            <nav class="l-header__menu-social" aria-label="公式SNS">
+              <ul>
+                <li class="l-header__menu-social-item"><a href="https://www.instagram.com/syio.official" target="_blank" rel="noopener noreferrer" aria-label="SYIO公式Instagram（新しいタブで開く）"><img src="assets/img/common/header_instagram.svg" alt=""></a></li>
+                <li class="l-header__menu-social-item"><a href="" target="_blank" rel="noopener noreferrer" aria-label="SYIO公式X（新しいタブで開く）"><img src="assets/img/common/header_X.svg" alt=""></a></li>
+                <li class="l-header__menu-social-item"><a href="" target="_blank" rel="noopener noreferrer" aria-label="SYIO公式YouTube（新しいタブで開く）"><img src="assets/img/common/header_youtube.svg" alt=""></a></li>
+              </ul>
+            </nav>
+            <nav class="l-header__menu-legal" aria-label="サイト関連情報">
+              <ul>
+                <li class="l-header__menu-legal-item"><a href="legal/privacy-policy/">プライバシーポリシー</a></li>
+                <li class="l-header__menu-legal-item"><a href="legal/terms-of-use/">サイト利用規約</a></li>
+                <li class="l-header__menu-legal-item"><a href="legal/disclaimer/">免責事項</a></li>
+                <li class="l-header__menu-legal-item"><a href="legal/event-guidelines/">イベント参加ガイドライン</a></li>       
+              </ul>
+            </nav>
           </div>
         </nav>
-
       </div>
     </header> <!-- /header -->
     
-    <main>
+    <main class="l-main">
       <!-- キービジュアルはコンパスモチーフ -->
     </main> <!-- /main -->
 
-    <footer class="footer">
+    <footer class="l-footer">
+      <div class="l-footer__inner">
+        <div class="l-footer__brand">
+          <div class="l-footer__brand-logo">
+            <a href="/">
+              <img src="assets/img/common/Logo.webp" alt="SYIO">
+            </a>
+          </div>
+          <p class="l-footer__brand-catchcopy">
+            <img src="assets/img/common/key-visual_text.png" alt="興味を可能性に。挑戦を未来に。">
+          </p>
+        </div>
+        <nav class="l-footer__menu" aria-label="フッターナビゲーション">
+          <ul class="l-footer__menu-main">
+            <li class="l-footer__menu-main-item">
+              <a href="/" class="l-footer__menu-main-item-link" aria-current="page">
+                TOP
+                <span class="l-footer__menu-main-item-link-arrow"></span>
+              </a>
+            </li>
+            <li class="l-footer__menu-main-item">
+              <div class="l-footer__menu-main-item-accordion">
+                <button class="l-footer__menu-main-item-accordion-trigger" type="button" aria-expanded="false">
+                  <span class="l-footer__menu-main-item-link">ABOUT</span>
+                  <span class="l-footer__menu-main-item-accordion-icon"></span>
+                </button>
+                <div class="l-footer__menu-main-item-accordion-content">
+                  <ul>
+                    <li><a href="about/">ABOUTトップ</a></li>
+                    <li><a href="about/member/">メンバー紹介</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="l-footer__menu-main-item">
+              <div class="l-footer__menu-main-item-accordion">
+                <button class="l-footer__menu-main-item-accordion-trigger" type="button" aria-expanded="false">
+                  <span class="l-footer__menu-main-item-link">PROJECTS</span>
+                  <span class="l-footer__menu-main-item-accordion-icon"></span>
+                </button>
+                <div class="l-footer__menu-main-item-accordion-content">
+                  <ul>
+                    <li><a href="projects/">PROJECTSトップ</a></li>
+                    <li><a href="" target="_blank" rel="noopener noreferrer">InQubiz</a></li>
+                    <li><a href="projects/syio-lab/">SYIOLab</a></li>
+                    <li><a href="projects/syio-plus/">SYIOPlus</a></li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="l-footer__menu-main-item">
+              <a href="news/" class="l-footer__menu-main-item-link">
+                NEWS
+                <span class="l-footer__menu-main-item-link-arrow"></span>
+              </a>
+            </li>
+            <li class="l-footer__menu-main-item">
+              <a href="partners/" class="l-footer__menu-main-item-link">
+                PARTNERS
+                <span class="l-footer__menu-main-item-link-arrow"></span>
+              </a>
+            </li>
+            <li class="l-footer__menu-main-item">
+              <a href="contact/" class="l-footer__menu-main-item-link">
+                CONTACT
+                <span class="l-footer__menu-main-item-link-arrow"></span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="l-footer__socialaccount">
+          <h2 class="l-footer__socialaccount-title">SNS公式アカウント</h2>
+          <ul class="l-footer__socialaccount-list">
+            <li class="l-footer__socialaccount-list-item"><a href="https://www.instagram.com/syio.official" target="_blank" rel="noopener noreferrer" aria-label="SYIO公式Instagram（新しいタブで開く）"><img src="assets/img/common/footer_instagram.svg" alt=""></a></li>
+              <li class="l-footer__socialaccount-list-item"><a href="" target="_blank" rel="noopener noreferrer" aria-label="SYIO公式X（新しいタブで開く）"><img src="assets/img/common/footer_X.svg" alt=""></a></li>
+              <li class="l-footer__socialaccount-list-item"><a href="" target="_blank" rel="noopener noreferrer" aria-label="SYIO公式YouTube（新しいタブで開く）"><img src="assets/img/common/footer_youtube.svg" alt=""></a></li>
+           </ul>
+        </div>
+        <nav class="l-footer__legal">
+          <ul class="l-footer__legal-main">
+            <li class="l-footer__legal-main-item"><a href="legal/privacy-policy/">プライバシーポリシー</a></li>
+            <li class="l-footer__legal-main-item"><a href="legal/terms-of-use/">サイト利用規約</a></li>
+            <li class="l-footer__legal-main-item"><a href="legal/disclaimer/">免責事項</a></li>
+            <li class="l-footer__legal-main-item"><a href="legal/event-guidelines/">イベント参加ガイドライン</a></li>
+          </ul>
+        </nav>
+        <p class="l-footer__copyright"><small>2027 &copy;SYIO & Saitama Youth Innovation Organization</small></p>
+      </div>
     </footer> <!-- /footer -->
     <script src="assets/js/jquery/jquery-4.0.0.min.js"></script>
     <script src="assets/js/common.js"></script>
