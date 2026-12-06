@@ -18,23 +18,23 @@
 
 //ヘッダースクロール監視
 const header = document.querySelector('.l-header');
-const footer = document.querySelector('.l-footer');
+// const footer = document.querySelector('.l-footer');
 
-if (header && footer) {
-  const footerObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        header.classList.toggle(
-          'is-hidden', entry.isIntersecting
-        );
-      });
-    },
-    {
-      threshold: 0
-    }
-  );
-  footerObserver.observe(footer);
-}
+// if (header && footer) {
+//   const footerObserver = new IntersectionObserver(
+//     (entries) => {
+//       entries.forEach((entry) => {
+//         header.classList.toggle(
+//           'is-hidden', entry.isIntersecting
+//         );
+//       });
+//     },
+//     {
+//       threshold: 0
+//     }
+//   );
+//   footerObserver.observe(footer);
+// }
 //ヘッダースクロール監視ここまで
 
 //ハンバーガーメニュー
