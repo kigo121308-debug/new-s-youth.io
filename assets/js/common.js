@@ -3,23 +3,44 @@
 (() => {
 
   // サイト全体の右クリックを禁止
-  document.addEventListener("contextmenu", (e) => {
+  document.addEventListener('contextmenu', (e) => {
     e.preventDefault();
   });
 
   // 画像のドラッグを禁止
-  document.addEventListener("dragstart", (e) => {
-    if (e.target.closest("img")) {
+  document.addEventListener('dragstart', (e) => {
+    if (e.target.closest('img')) {
       e.preventDefault();
     }
   });
 
 })();
 
+//ヘッダースクロール監視
+const header = document.querySelector('.l-header');
+const footer = document.querySelector('.l-footer');
+
+if (header && footer) {
+  const footerObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        header.classList.toggle(
+          'is-hidden', entry.isIntersecting
+        );
+      });
+    },
+    {
+      threshold: 0
+    }
+  );
+  footerObserver.observe(footer);
+}
+//ヘッダースクロール監視ここまで
+
 //ハンバーガーメニュー
-const ham = document.querySelector(".l-header__toggle");
-const nav = document.querySelector(".l-header__menu");
-const hamLabel = document.querySelector(".l-header__toggle-label");
+const ham = document.querySelector('.l-header__toggle');
+const nav = document.querySelector('.l-header__menu');
+const hamLabel = document.querySelector('.l-header__toggle-label');
 const body = document.body;
 
 let scrollPosition = 0
@@ -32,6 +53,7 @@ const isIOS =
 function openMenu() {
   scrollPosition = window.scrollY;
 
+  header.classList.add('is-open');
   nav.classList.add('is-open');
   ham.classList.add('is-open');
   body.classList.add('is-menu-open');
@@ -46,6 +68,7 @@ function openMenu() {
 }
 
 function closeMenu() {
+  header.classList.remove('is-open');
   nav.classList.remove('is-open');
   ham.classList.remove('is-open');
   body.classList.remove('is-menu-open');
@@ -92,3 +115,23 @@ if (ham && nav) {
 }
 //ハンバーガーメニューここまで
 
+
+//フッターアコーディオンメニュー
+document.querySelectorAll(
+  '.l-footer__menu-main-item-accordion'
+).forEach((accordion) => {
+
+  const trigger = accordion.querySelector(
+    '.l-footer__menu-main-item-accordion-trigger'
+  );
+
+  if (!trigger) return;
+
+  trigger.addEventListener('click', () => {
+
+    const isOpen = accordion.classList.toggle('is-open');
+
+    trigger.setAttribute('aria-expanded', isOpen);
+  });
+});
+//フッターアコーディオンメニューここまで
