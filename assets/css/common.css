@@ -732,7 +732,6 @@ body.is-menu-open {
   .l-header__menu-logo img {
     display: block;
     width: 100%;
-    height: 100%;
     object-fit: contain;
   }
 
