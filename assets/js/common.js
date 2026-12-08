@@ -39,6 +39,7 @@ const header = document.querySelector('.l-header');
 
 //ハンバーガーメニュー
 const ham = document.querySelector('.l-header__toggle');
+const backdrop = document.querySelector('.l-header__backdrop');
 const nav = document.querySelector('.l-header__menu');
 const hamLabel = document.querySelector('.l-header__toggle-label');
 const body = document.body;
@@ -56,9 +57,11 @@ function openMenu() {
   header.classList.add('is-open');
   nav.classList.add('is-open');
   ham.classList.add('is-open');
+  backdrop.classList.add('is-open');
   body.classList.add('is-menu-open');
 
   ham.setAttribute('aria-expanded', 'true');
+  ham.setAttribute('aria-label', 'メニューを閉じる');
 
   if (isIOS) {
     body.style.position = 'fixed';
@@ -71,9 +74,11 @@ function closeMenu() {
   header.classList.remove('is-open');
   nav.classList.remove('is-open');
   ham.classList.remove('is-open');
+  backdrop.classList.remove('is-open');
   body.classList.remove('is-menu-open');
 
   ham.setAttribute('aria-expanded', 'false');
+  ham.setAttribute('aria-label', 'メニューを開く');
 
   if (isIOS) {
     body.style.removeProperty('position');
@@ -83,6 +88,8 @@ function closeMenu() {
     window.scrollTo(0, scrollPosition);
   }
 }
+
+backdrop.addEventListener('click', closeMenu);
 
 if (ham && nav) {
   ham.addEventListener('click', () => {
